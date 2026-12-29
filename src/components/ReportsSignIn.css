@@ -1,0 +1,55 @@
+.reports-signin {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  background: radial-gradient(ellipse at 20% 25%, #f5e6f2, transparent 55%), var(--background);
+}
+
+.reports-signin-card {
+  width: min(100%, 460px);
+  padding: clamp(24px, 6vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 22px 70px #2523350b;
+  overflow-wrap: anywhere;
+}
+
+.reports-signin-brand { margin-bottom: 34px; }
+.reports-signin-card h1 { font-size: clamp(25px, 5vw, 34px); margin-bottom: 10px; }
+.reports-signin-card > p { color: var(--muted); font-size: 14px; }
+.reports-signin-card .error-message { color: #b22f48; }
+
+.reports-dash-access {
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 24px 0;
+  font-size: 14px;
+}
+
+.reports-dash-access p { margin: 6px 0 0; }
+
+.reports-google-button {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid #dadce0;
+  background: #fff;
+  color: #1f1f1f;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.reports-signin-card .reports-signin-note { font-size: 12px; margin: 14px 0 0; }
+.reports-signin-link { margin-top: 16px; border: 0; background: transparent; color: var(--primary); cursor: pointer; padding: 8px 0; }
+.reports-account { display: flex; align-items: center; gap: 10px; min-width: 0; color: var(--muted); font-size: 12px; }
+.reports-account > span { max-width: min(28vw, 240px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.reports-account button { cursor: pointer; white-space: nowrap; }
+.reports-account small { color: #b22f48; }
+.reports-workspace-actions { display: flex; align-items: center; gap: 10px; }
+
+@media (max-width: 620px) {
+  .reports-account > span { display: none; }
+}

@@ -4,7 +4,7 @@ import Icon from "./components/Icon";
 import FlipkartSettlementUpload from "./components/FlipkartSettlementUpload";
 import "./components/Marketplace.css";
 
-export default function App() {
+export default function App({ accountControls }) {
   const [marketplace, setMarketplace] = useState(null);
   const [meeshoOpened, setMeeshoOpened] = useState(false);
   const [flipkartOpened, setFlipkartOpened] = useState(false);
@@ -32,7 +32,7 @@ export default function App() {
               <span className="brand-mark">h<span>.</span></span>
               <span>hisab<span className="brand-caption">SELLER WORKSPACE</span></span>
             </a>
-            <span className="marketplace-header-note"><Icon name="report" size={16} /> Your business, in numbers</span>
+            {accountControls}
           </header>
 
           <main className={`marketplace-main${marketplace === "flipkart" ? " settlement-main" : ""}`}>
@@ -69,7 +69,7 @@ export default function App() {
       </div>
       {meeshoOpened && (
         <div hidden={marketplace !== "meesho"}>
-          <MeeshoProfitDashboard onChangeMarketplace={changeMarketplace} />
+          <MeeshoProfitDashboard onChangeMarketplace={changeMarketplace} accountControls={accountControls} />
         </div>
       )}
     </>
