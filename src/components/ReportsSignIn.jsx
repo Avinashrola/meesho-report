@@ -132,8 +132,8 @@ export default function ReportsSignIn({ children }) {
       <h1 id="reports-signin-title">Sign in to Dash Reports</h1>
       <p>View your Meesho and Flipkart reports in one workspace.</p>
       <div className="reports-dash-access">
-        <strong>Already use Dash Manager?</strong>
-        <p>Sign in with the same Google email you use in the Dash app to get free access to Reports.</p>
+        <strong>क्या आप Dash Manager पहले से इस्तेमाल कर रहे हैं?</strong>
+        <p>Dash ऐप में जिस Google ईमेल से लॉगिन करते हैं, उसी ईमेल से यहाँ साइन इन करें और Reports का मुफ़्त इस्तेमाल करें।</p>
       </div>
       <button className="reports-google-button" type="button" disabled={!auth || busy} onClick={handleSignIn}>
         {busy ? "Opening Google sign-in…" : "Continue with Google"}

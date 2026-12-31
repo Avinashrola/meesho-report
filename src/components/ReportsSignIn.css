@@ -22,24 +22,53 @@
 .reports-signin-card .error-message { color: #b22f48; }
 
 .reports-dash-access {
-  background: var(--soft);
+  background: linear-gradient(135deg, #fff8fd, var(--soft));
+  border: 1px solid #e8c9e2;
+  border-left: 4px solid var(--primary);
   border-radius: 12px;
-  padding: 16px;
+  padding: 18px;
   margin: 24px 0;
   font-size: 14px;
+  box-shadow: 0 8px 22px #641b6710;
 }
 
-.reports-dash-access p { margin: 6px 0 0; }
+.reports-dash-access strong {
+  display: block;
+  color: var(--primary-dark);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.reports-dash-access p { margin: 8px 0 0; line-height: 1.6; }
 
 .reports-google-button {
   width: 100%;
-  padding: 13px 16px;
+  padding: 15px 18px;
   border-radius: 10px;
-  border: 1px solid #dadce0;
-  background: #fff;
-  color: #1f1f1f;
-  font-weight: 650;
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
   cursor: pointer;
+  box-shadow: 0 8px 18px #98228233;
+  transition: background-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.reports-google-button:hover:not(:disabled) {
+  background: var(--primary-dark);
+  box-shadow: 0 10px 22px #641b673d;
+  transform: translateY(-1px);
+}
+
+.reports-google-button:focus-visible {
+  outline: 3px solid #d6a5cf;
+  outline-offset: 3px;
+}
+
+.reports-google-button:disabled {
+  cursor: not-allowed;
+  opacity: .65;
 }
 
 .reports-signin-card .reports-signin-note { font-size: 12px; margin: 14px 0 0; }
